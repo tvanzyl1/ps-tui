@@ -164,3 +164,8 @@ dotnet --version
 ```
 
 Confirm that variables and `cd` persist in one session, separate sessions keep independent state, history and snippets load, and large output is trimmed instead of growing without limit.
+
+<img width="1198" height="718" alt="TUI commands" src="https://github.com/user-attachments/assets/8219f076-8613-4e80-b0f1-1ff83409bd49" />
+
+<img width="1192" height="711" alt="history search" src="https://github.com/user-attachments/assets/9ce6d517-bc95-4a74-b728-3b6ee9dc0ec2" />
+
