@@ -1,0 +1,14 @@
+[
+  {
+    "Name": "Git Update Main",
+    "Command": "git fetch upstream; git checkout main; git merge upstream/main; git push origin main",
+    "Description": "Updates local and origin main from upstream.",
+    "Category": "Git"
+  },
+  {
+    "Name": "Winget Update All",
+    "Command": "winget upgrade --all --silent --accept-package-agreements --accept-source-agreements",
+    "Description": "Updates all upgradeable winget packages silently.",
+    "Category": "Windows"
+  }
+]
