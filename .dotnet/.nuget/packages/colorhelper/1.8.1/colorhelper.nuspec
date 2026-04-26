@@ -1,0 +1,90 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>ColorHelper</id>
+    <version>1.8.1</version>
+    <authors>Artyom Gritsuk</authors>
+    <license type="expression">MIT</license>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <icon>logo.jpg</icon>
+    <projectUrl>https://github.com/iamartyom/ColorHelper</projectUrl>
+    <description>This library contains several useful classes:
+
+- ColorConverter
+
+RgbToHex
+RgbToCmyk
+RgbToHsv
+RgbToHsl
+RgbToXyz
+RgbToYuv
+RgbToYiq
+HexToRgb
+HexToCmyk
+HexToHsv
+HexToHsl
+HexToXyz
+HexToYuv
+HexToYiq
+CmykToRgb
+CmykToHex
+CmykToHsv
+CmykToHsl
+CmykToXyz
+CmykToYuv
+CmykToYiq
+HsvToRgb
+HsvToHex
+HsvToCmyk
+HsvToHsl
+HsvToXyz
+HsvToYuv
+HsvToYiq
+HslToRgb
+HslToHex
+HslToCmyk
+HslToHsv
+HslToXyz
+HslToYuv
+HslToYiq
+XyzToRgb
+XyzToHex
+XyzToCmyk
+XyzToHsv
+XyzToHsl
+XyzToYuv
+XyzToYiq
+YiqToRgb
+YiqToHex
+YiqToCmyk
+YiqToHsv
+YiqToHsl
+YiqToXyz
+YiqToYuv
+YuvToRgb
+YuvToHex
+YuvToCmyk
+YuvToHsv
+YuvToHsl
+YuvToXyz
+YuvToYiq
+
+- ColorComparer
+
+- ColorGenerator
+
+GetRandomColor
+GetLightRandomColor
+GetDarkRandomColor
+
+Enums
+
+- ColorName</description>
+    <releaseNotes>Update HslToRgb method</releaseNotes>
+    <tags>Color, Converter, RGB, HEX, CMYK, HSV, HSL, XYZ, YIQ, YUV</tags>
+    <repository url="https://github.com/iamartyom/ColorHelper" />
+    <dependencies>
+      <group targetFramework=".NETStandard2.0" />
+    </dependencies>
+  </metadata>
+</package>

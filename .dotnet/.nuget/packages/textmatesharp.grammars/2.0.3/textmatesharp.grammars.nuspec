@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>TextMateSharp.Grammars</id>
+    <version>2.0.3</version>
+    <authors>Daniel Peñalba</authors>
+    <license type="expression">MIT</license>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <projectUrl>https://github.com/danipen/TextMateSharp</projectUrl>
+    <description>A set of grammars and Themes that can be used by TextMateSharp</description>
+    <repository type="git" commit="4532112f6ee96c8d7847ee66a79719dfe58e9f43" />
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="TextMateSharp" version="2.0.3" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+</package>

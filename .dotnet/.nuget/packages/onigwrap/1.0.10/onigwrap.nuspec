@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Onigwrap</id>
+    <version>1.0.10</version>
+    <authors>Aikawa Yataro</authors>
+    <license type="expression">MIT</license>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <readme>README.md</readme>
+    <projectUrl>https://github.com/aikawayataro/Onigwrap</projectUrl>
+    <description>Simple wrapper for Oniguruma.</description>
+    <copyright>Copyright (c) 2024 Aikawa Yataro</copyright>
+    <repository type="git" url="https://github.com/aikawayataro/Onigwrap.git" commit="f8a040b6ceede60530b9572e73a5cce5e867daba" />
+    <dependencies>
+      <group targetFramework=".NETFramework4.7.1">
+        <dependency id="System.Memory" version="4.6.0" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="System.Memory" version="4.6.0" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+</package>

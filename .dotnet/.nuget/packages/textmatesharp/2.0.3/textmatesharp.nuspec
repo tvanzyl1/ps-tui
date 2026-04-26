@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>TextMateSharp</id>
+    <version>2.0.3</version>
+    <authors>Daniel Peñalba</authors>
+    <license type="expression">MIT</license>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <projectUrl>https://github.com/danipen/TextMateSharp</projectUrl>
+    <description>An interpreter for grammar files as defined by TextMate. TextMate grammars use the oniguruma dialect (https://github.com/kkos/oniguruma). Supports loading grammar files only from JSON format. Cross - grammar injections are currently not supported.
+
+TextMateSharp is a port of microsoft/vscode-textmate that brings TextMate grammars to dotnet ecosystem. The implementation is based the Java port eclipse/tm4e.
+
+TextMateSharp uses a wrapper around Oniguruma regex engine.</description>
+    <repository type="git" url="https://github.com/danipen/TextMateSharp" commit="4532112f6ee96c8d7847ee66a79719dfe58e9f43" />
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="Onigwrap" version="1.0.10" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+</package>

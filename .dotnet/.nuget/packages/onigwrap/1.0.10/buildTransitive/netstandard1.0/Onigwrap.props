@@ -1,0 +1,11 @@
+<Project>
+
+  <PropertyGroup>
+    <OnigwrapWasmLibraryPath>$(MSBuildThisFileDirectory)/wasm</OnigwrapWasmLibraryPath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <OnigwrapWasmLibrary Include="$(OnigwrapWasmLibraryPath)/**/libonigwrap.a" />
+  </ItemGroup>
+
+</Project>
